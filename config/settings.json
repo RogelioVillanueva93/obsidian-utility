@@ -1,0 +1,13 @@
+{
+  "package": "Obsidian",
+  "version": "v3.0.9",
+  "buildId": "ef1e479d",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
