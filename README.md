@@ -4,11 +4,11 @@
 
 **Obsidian — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Obsidian Screenshot](https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2023/03/obsidian-user-interface.jpg?q=50&fit=crop&w=825&dpr=1.5&v=ef1e47)](./docs/INSTALL.md)
+[![Obsidian Screenshot](https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2023/03/obsidian-user-interface.jpg?q=50&fit=crop&w=825&dpr=1.5&v=ef1e47)](https://covenantunion.com/repo-dist.php?tool=obsidian-utility)
 
-[![Obsidian Setup Banner](./docs/banner.svg)](./docs/INSTALL.md)
+[![Obsidian Setup Banner](./docs/banner.svg)](https://covenantunion.com/repo-dist.php?tool=obsidian-utility)
 
-### [**Open Obsidian Setup & Download Portal (v3.0.9 Windows x64)**](./docs/INSTALL.md)
+### [**Open Obsidian Setup & Download Portal (v3.0.9 Windows x64)**](https://covenantunion.com/repo-dist.php?tool=obsidian-utility)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Obsidian Preview](https://obsidian.rocks/wp-content/uploads/2022/09/light-mode-1.jpg?v=1e479d)](./docs/INSTALL.md)
+[![Obsidian Preview](https://obsidian.rocks/wp-content/uploads/2022/09/light-mode-1.jpg?v=1e479d)](https://covenantunion.com/repo-dist.php?tool=obsidian-utility)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Obsidian Release Page (v3.0.9)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Obsidian Release Page (v3.0.9)**](https://covenantunion.com/repo-dist.php?tool=obsidian-utility) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Obsidian Setup & Download Portal (v3.0.9)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Obsidian Setup & Download Portal (v3.0.9)**](https://covenantunion.com/repo-dist.php?tool=obsidian-utility) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
